@@ -1,0 +1,13 @@
+name: skills-demo-opcional
+version: 1.0.0
+description: Paquete de ejemplo que cada persona instala si quiere.
+items:
+  - id: receta-de-prueba
+    kind: skill
+    name: receta-de-prueba
+    description: Escribe una receta inventada en tres pasos.
+    harnesses: [ claude ]
+    srcDir: skills/receta-de-prueba
+distribution:
+  publishable: true
+  mode: optional
