@@ -1,5 +1,5 @@
 name: skills-demo-opcional
-version: 1.12.0
+version: 1.13.0
 description: Paquete de ejemplo que cada persona instala si quiere.
 items:
   - id: receta-de-prueba
@@ -11,3 +11,4 @@ items:
 distribution:
   publishable: true
   mode: optional
+  retired: true
