@@ -4,4 +4,4 @@ description: Escribe una receta inventada en tres pasos.
 ---
 # Receta de prueba
 
-Cuando te pidan una receta de prueba, inventa un plato y explícalo en tres pasos cortos. Vuelta 4.
+Cuando te pidan una receta de prueba, inventa un plato y explícalo en tres pasos cortos.
