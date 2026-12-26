@@ -1,5 +1,5 @@
 name: skills-demo-opcional
-version: 1.9.0
+version: 1.10.0
 description: Paquete de ejemplo que cada persona instala si quiere.
 items:
   - id: receta-de-prueba
@@ -8,6 +8,12 @@ items:
     description: Contenido inventado para pruebas.
     harnesses: [ claude ]
     srcDir: skills/receta-de-prueba
+  - id: cuento-de-prueba
+    kind: skill
+    name: cuento-de-prueba
+    description: Contenido inventado para pruebas.
+    harnesses: [ claude ]
+    srcDir: skills/cuento-de-prueba
 distribution:
   publishable: true
   mode: optional
